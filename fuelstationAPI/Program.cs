@@ -49,7 +49,7 @@ builder.Services.AddSwaggerGen(options =>
         Type = SecuritySchemeType.Http,
         Scheme = "bearer",
         BearerFormat = "JWT",
-        Description = "Login se mila token paste karo. Sirf token likho, Bearer mat likho."
+        Description = "Paste the token received after login. Enter only the token; do not include the word \"Bearer."
     });
 
     options.AddSecurityRequirement(document => new OpenApiSecurityRequirement
